@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: breathewell
+    env: python
+    region: oregon
+    plan: free
+    branch: main
+    buildCommand: ""
+    startCommand: python3 server.py
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: 10000
+      - key: PYTHON_VERSION
+        value: 3.11.0

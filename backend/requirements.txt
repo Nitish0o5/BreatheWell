@@ -1,0 +1,2 @@
+# BreatheWell uses only Python 3 standard library
+# No external dependencies required
